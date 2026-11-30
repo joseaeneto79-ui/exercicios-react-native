@@ -1,12 +1,16 @@
 import React from 'react'
-import { View, StyleSheet } from 'react-native' 
+import { SafeAreaView, StyleSheet } from 'react-native' 
 
-import Diferenciar from './components/Diferenciar'
+import UsuarioLogado from './components/UsuarioLogado'
+// import Familia from './components/relacao/Familia'
+// import Membro from './components/relacao/Membro'
+// import ParImpar from './components/ParImpar'
+// import Diferenciar from './components/Diferenciar'
 // import ContadorV2 from './components/contador/ContadorV2'
 // import Pai from './components/indireta/Pai';
 // import Pai from './components/direta/Pai';
 // import Contador from './components/Contador'
-// import Botao from './components/Botao'
+// import Botao from './components/Botao' 
 // import Titulo from './components/Titulo';
 // import Aleatorio from './components/Aleatorio'
 // import MinMax from './components/MinMax'
@@ -14,9 +18,24 @@ import Diferenciar from './components/Diferenciar'
 // import Primeiro from './components/Primeiro'
 
 export default () => (   
-    <View style={styles.App}>  
-      <Diferenciar />
+    <SafeAreaView style={styles.App}>  
+      <UsuarioLogado usuario={{ nome: "Gui", email: "gui@gui.com" }} />
+      <UsuarioLogado usuario={{ nome: "Ana"}} />
+      <UsuarioLogado usuario={{ email: "Carlos@empresa.com"}} />
+      <UsuarioLogado usuario={null} />
+      <UsuarioLogado usuario={{}} />
     {/*   
+    <Familia>
+      <Membro nome="Bia" sobrenome="Arruda" />
+      <Membro nome="Carlos" sobrenome="Arruda" />
+    </Familia>
+    <Familia>
+      <Membro nome="Ana" sobrenome="Silva" />
+      <Membro nome="Julia" sobrenome="Silva" />
+      <Membro nome="Jose" sobrenome="Silva" />
+      <Membro nome="Antonio" sobrenome="Silva" />
+    </Familia>
+    <Diferenciar />
     <ContadorV2 />
     <Pai />
     <Pai />
@@ -25,7 +44,7 @@ export default () => (
     <Contador />
     <Titulo principal="Cadastro Produto" 
     secundario="Tela de Cadastro do Produto" /> */}
-    </View>
+    </SafeAreaView>
 )
 
 const styles = StyleSheet.create({
