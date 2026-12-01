@@ -1,7 +1,16 @@
 import React from 'react'
 import { SafeAreaView, StyleSheet } from 'react-native' 
 
-import UsuarioLogado from './components/UsuarioLogado'
+import Mega from './components/mega/Mega'
+// import FlexboxV4 from './components/layout/FlexboxV4'
+// import FlexboxV3 from './components/layout/FlexboxV3'
+// import FlexboxV2 from './components/layout/FlexboxV2'
+// import FlexboxV1 from './components/layout/FlexboxV1'
+// import Quadrado from './components/layout/Quadrado'
+// import DigiteSeuNome from './components/DigiteSeuNome'
+// import ListaProdutosV2 from './components/produtos/ListaProdutosV2'
+// import ListaProdutos from './components/produtos/ListaProdutos'
+// import UsuarioLogado from './components/UsuarioLogado'
 // import Familia from './components/relacao/Familia'
 // import Membro from './components/relacao/Membro'
 // import ParImpar from './components/ParImpar'
@@ -19,12 +28,20 @@ import UsuarioLogado from './components/UsuarioLogado'
 
 export default () => (   
     <SafeAreaView style={styles.App}>  
+    <Mega />
+    {/*
+    <FlexboxV4 />
+    <FlexboxV3 />
+    <FlexboxV2 />
+      <FlexboxV1 />
+      <DigiteSeuNome />
+    <ListaProdutosV2 />
+    <ListaProdutos />
       <UsuarioLogado usuario={{ nome: "Gui", email: "gui@gui.com" }} />
       <UsuarioLogado usuario={{ nome: "Ana"}} />
       <UsuarioLogado usuario={{ email: "Carlos@empresa.com"}} />
       <UsuarioLogado usuario={null} />
       <UsuarioLogado usuario={{}} />
-    {/*   
     <Familia>
       <Membro nome="Bia" sobrenome="Arruda" />
       <Membro nome="Carlos" sobrenome="Arruda" />
