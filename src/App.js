@@ -28,7 +28,7 @@ import Mega from './components/mega/Mega'
 
 export default () => (   
     <SafeAreaView style={styles.App}>  
-    <Mega />
+    <Mega qtdeNumneros = {12} />
     {/*
     <FlexboxV4 />
     <FlexboxV3 />
